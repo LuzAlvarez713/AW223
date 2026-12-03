@@ -1,5 +1,3 @@
-
-
 class config:
     MYSQL_HOST="localhost"
     MYSQL_USER="root"
